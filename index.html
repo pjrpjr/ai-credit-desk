@@ -76,5 +76,13 @@ Email <a href="mailto:panjinrun@gmail.com?subject=Cloud%20credits">panjinrun@gma
 
 <footer>AI Credit Desk · This page is informational; terms are set in a signed term sheet.</footer>
 </div>
+<script>
+const ref=new URLSearchParams(location.search).get('ref');
+if(ref){
+  document.querySelector('.kicker').textContent='Referred by '+ref+' · AI Credit Desk';
+  const a=document.querySelector('.cta a');
+  a.href='mailto:panjinrun@gmail.com?subject=Cloud%20credits%20(ref:'+encodeURIComponent(ref)+')';
+}
+</script>
 </body>
 </html>
